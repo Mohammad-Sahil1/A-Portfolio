@@ -1,36 +1,36 @@
-
 <!DOCTYPE html>
 <html class="dark" lang="en">
 <head>
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
- 
+
     <!-- SEO Meta Tags -->
-    <title>Mohammad Sahil | Data Analyst Portfolio</title>
-    <meta name="description" content="Mohammad Sahil — Data Analyst based in Doha, Qatar. Skilled in SQL, Python, Power BI, and Advanced Excel. View live projects, certifications, and download CV.">
-    <meta name="keywords" content="Mohammad Sahil, Data Analyst, Doha Qatar, SQL, Python, Power BI, Data Analytics, Business Intelligence, Data Visualization">
+    <title>Mohammad Sahil | Data Analyst & Reporting Specialist — Doha, Qatar</title>
+    <meta name="description" content="Mohammad Sahil — Data Analyst in Doha, Qatar. Skilled in SQL, Python, Power BI, and Advanced Excel. Proven 60% reporting time reduction. Immediately available with NOC.">
+    <meta name="keywords" content="Mohammad Sahil, Data Analyst, Doha Qatar, SQL, Python, Power BI, Reporting Specialist, Business Intelligence, Data Visualization, NOC Ready">
     <meta name="author" content="Mohammad Sahil">
     <meta name="robots" content="index, follow">
-    
+
     <!-- Open Graph / Social Media -->
-    <meta property="og:title" content="Mohammad Sahil | Data Analyst Portfolio">
-    <meta property="og:description" content="Data Analyst based in Doha, Qatar. Skilled in SQL, Python, Power BI, and Advanced Excel.">
+    <meta property="og:title" content="Mohammad Sahil | Data Analyst & Reporting Specialist">
+    <meta property="og:description" content="Doha-based Data Analyst turning messy POS, CRM, and billing data into automated Power BI & Excel dashboards. Immediately available with NOC.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mohammad-sahil1.github.io/mohammad-sahil-portfolio/">
-    
+
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Mohammad Sahil | Data Analyst Portfolio">
-    <meta name="twitter:description" content="Data Analyst based in Doha, Qatar. Skilled in SQL, Python, Power BI, and Advanced Excel.">
-    
+    <meta name="twitter:title" content="Mohammad Sahil | Data Analyst & Reporting Specialist">
+    <meta name="twitter:description" content="Data Analyst in Doha, Qatar. SQL, Python, Power BI, Advanced Excel. Immediately available with NOC.">
+
     <!-- Structured Data for Google -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Mohammad Sahil",
-      "jobTitle": "Data Analyst",
+      "jobTitle": "Data Analyst & Reporting Specialist",
       "address": {
+        "@context": "https://schema.org",
         "@type": "PostalAddress",
         "addressLocality": "Doha",
         "addressCountry": "Qatar"
@@ -41,10 +41,10 @@
       "sameAs": [
         "https://github.com/Mohammad-Sahil1"
       ],
-      "knowsAbout": ["SQL", "Python", "Power BI", "Data Analytics", "Business Intelligence", "Data Visualization", "Advanced Excel"]
+      "knowsAbout": ["SQL", "Python", "Power BI", "Data Analytics", "Business Intelligence", "Data Visualization", "Advanced Excel", "Automated Reporting"]
     }
     </script>
- 
+
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
@@ -54,129 +54,35 @@
             theme: {
                 extend: {
                     colors: {
-                        "navy-deep": "#0a1628",
-                        "navy-mid": "#0f1e3a",
-                        "navy-card": "#132544",
+                        "navy-deep": "#060e1d",
+                        "navy-mid": "#0b172a",
+                        "navy-card": "#10213d",
                         "blue-accent": "#3b82f6",
                         "blue-light": "#60a5fa",
                         "blue-dark": "#1d4ed8",
-                        "text-primary": "#e2e8f0",
+                        "text-primary": "#f1f5f9",
                         "text-secondary": "#94a3b8",
                         "text-muted": "#64748b",
                     },
                     fontFamily: {
                         "sans": ["Inter", "sans-serif"],
                         "mono": ["JetBrains Mono", "monospace"],
-                    },
-                    fontSize: {
-                        "display": ["48px", {"lineHeight": "56px", "fontWeight": "700"}],
-                        "headline": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
                     }
                 }
             }
         }
     </script>
     <style>
-        body {
-            /* Make background transparent to show video */
-            background-color: transparent;
-            color: #e2e8f0;
-            font-family: 'Inter', sans-serif;
+        html {
             scroll-behavior: smooth;
         }
- 
-        .card {
-            background: linear-gradient(145deg, rgba(19, 37, 68, 0.85), rgba(15, 30, 58, 0.85));
-            backdrop-filter: blur(8px);
-            border: 1px solid rgba(59, 130, 246, 0.12);
-            border-radius: 12px;
-            transition: all 0.3s ease;
+        body {
+            background-color: transparent;
+            color: #f1f5f9;
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
         }
-        .card:hover {
-            border-color: rgba(59, 130, 246, 0.35);
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4), 0 0 15px rgba(59, 130, 246, 0.08);
-            transform: translateY(-4px);
-        }
- 
-        .btn-primary {
-            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
-            color: #ffffff;
-            font-weight: 600;
-            border-radius: 8px;
-            transition: all 0.2s ease;
-        }
-        .btn-primary:hover {
-            background: linear-gradient(135deg, #60a5fa, #3b82f6);
-            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
-        }
- 
-        .btn-outline {
-            background: rgba(10, 22, 40, 0.5);
-            backdrop-filter: blur(4px);
-            border: 1px solid rgba(59, 130, 246, 0.4);
-            color: #60a5fa;
-            font-weight: 600;
-            border-radius: 8px;
-            transition: all 0.2s ease;
-        }
-        .btn-outline:hover {
-            background: rgba(59, 130, 246, 0.2);
-            border-color: #3b82f6;
-        }
- 
-        .tag {
-            background: rgba(59, 130, 246, 0.1);
-            backdrop-filter: blur(4px);
-            border: 1px solid rgba(59, 130, 246, 0.25);
-            color: #60a5fa;
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 11px;
-            padding: 4px 12px;
-            border-radius: 6px;
-        }
- 
-        .achievement-bar {
-            background: linear-gradient(135deg, rgba(15, 30, 58, 0.8), rgba(19, 37, 68, 0.8));
-            backdrop-filter: blur(8px);
-            border: 1px solid rgba(59, 130, 246, 0.15);
-            border-radius: 12px;
-        }
- 
-        .section-label {
-            color: #3b82f6;
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 12px;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            font-weight: 500;
-        }
- 
-        .nav-link {
-            color: #94a3b8;
-            transition: color 0.2s;
-        }
-        .nav-link:hover, .nav-link.active-nav {
-            color: #60a5fa;
-        }
- 
-        .grid-bg {
-            background-image: radial-gradient(circle at 1px 1px, rgba(59, 130, 246, 0.06) 1px, transparent 0);
-            background-size: 32px 32px;
-            /* Added a semi-transparent dark overlay to keep text readable over the video */
-            background-color: rgba(10, 22, 40, 0.5); 
-        }
- 
-        .fade-in {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.6s ease, transform 0.6s ease;
-        }
-        .fade-in.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
- 
-        /* Video Background CSS */
+        /* Restored Looping Video Background */
         .video-bg {
             position: fixed;
             top: 0;
@@ -187,335 +93,383 @@
             z-index: -10;
             pointer-events: none;
         }
- 
-        /* Certificate View Modal */
+        .grid-bg {
+            background-image: radial-gradient(circle at 1px 1px, rgba(59, 130, 246, 0.08) 1px, transparent 0);
+            background-size: 32px 32px;
+            background-color: rgba(6, 14, 29, 0.62);
+        }
+        .card {
+            background: linear-gradient(145deg, rgba(16, 33, 61, 0.88), rgba(11, 23, 42, 0.88));
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(59, 130, 246, 0.16);
+            border-radius: 12px;
+            transition: all 0.25s ease;
+        }
+        .card:hover {
+            border-color: rgba(59, 130, 246, 0.45);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+            transform: translateY(-3px);
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+            color: #ffffff;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #60a5fa, #3b82f6);
+            box-shadow: 0 4px 16px rgba(59, 130, 246, 0.35);
+        }
+        .btn-outline {
+            background: rgba(11, 23, 42, 0.7);
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(59, 130, 246, 0.4);
+            color: #60a5fa;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+        .btn-outline:hover {
+            background: rgba(59, 130, 246, 0.18);
+            border-color: #60a5fa;
+        }
+        .tag {
+            background: rgba(59, 130, 246, 0.12);
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(59, 130, 246, 0.28);
+            color: #93c5fd;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            padding: 4px 12px;
+            border-radius: 6px;
+        }
+        .achievement-bar {
+            background: linear-gradient(135deg, rgba(16, 33, 61, 0.85), rgba(11, 23, 42, 0.85));
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(59, 130, 246, 0.18);
+            border-radius: 12px;
+        }
+        .section-label {
+            color: #60a5fa;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+        .nav-link {
+            color: #94a3b8;
+            transition: color 0.2s;
+        }
+        .nav-link:hover {
+            color: #60a5fa;
+        }
+        /* Certificate Modal */
         .cert-modal-overlay {
             position: fixed;
             inset: 0;
-            background: rgba(5, 13, 26, 0.85);
+            background: rgba(3, 8, 18, 0.88);
             backdrop-filter: blur(6px);
             z-index: 100;
             display: none;
             align-items: center;
             justify-content: center;
-            padding: 24px;
+            padding: 20px;
         }
         .cert-modal-overlay.open {
             display: flex;
         }
         .cert-modal-box {
-            background: linear-gradient(145deg, rgba(19, 37, 68, 0.97), rgba(15, 30, 58, 0.97));
-            border: 1px solid rgba(59, 130, 246, 0.25);
+            background: #0b172a;
+            border: 1px solid rgba(59, 130, 246, 0.3);
             border-radius: 14px;
             width: 100%;
-            max-width: 820px;
+            max-width: 860px;
             max-height: 90vh;
             display: flex;
             flex-direction: column;
             overflow: hidden;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.5);
-        }
-        .cert-modal-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 16px 20px;
-            border-bottom: 1px solid rgba(59, 130, 246, 0.15);
-        }
-        .cert-modal-body {
-            flex: 1;
-            overflow: hidden;
-            background: #0a1628;
+            box-shadow: 0 24px 64px rgba(0,0,0,0.6);
         }
         .cert-modal-body iframe {
             width: 100%;
-            height: 100%;
-            min-height: 65vh;
+            height: 65vh;
             border: none;
-        }
-        .cert-modal-footer {
-            padding: 14px 20px;
-            border-top: 1px solid rgba(59, 130, 246, 0.15);
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            justify-content: flex-end;
-        }
-        .cert-modal-close {
-            background: transparent;
-            border: none;
-            color: #94a3b8;
-            cursor: pointer;
-            font-size: 22px;
-            line-height: 1;
-        }
-        .cert-modal-close:hover {
-            color: #60a5fa;
+            background: #060e1d;
         }
     </style>
 </head>
 <body class="overflow-x-hidden grid-bg">
- 
-<!-- Fullscreen Looping Video Background from Velorah Prompt -->
-<video autoPlay loop muted playsInline class="video-bg">
+
+<!-- Fullscreen Looping Video Background from First Portfolio -->
+<video autoplay loop muted playsinline class="video-bg">
     <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260314_131748_f2ca2a28-fed7-44c8-b9a9-bd9acdd5ec31.mp4" type="video/mp4">
 </video>
- 
+
 <!-- Navigation -->
-<nav class="fixed top-0 w-full z-50 border-b border-blue-accent/15">
-    <div class="flex justify-between items-center max-w-[1200px] mx-auto px-4 md:px-16 h-16">
-        <div class="font-semibold text-lg text-text-primary flex items-center gap-3">
-            <span class="text-blue-accent">Mohammad Sahil</span>
-            <span class="hidden sm:inline text-sm text-text-secondary font-mono">Data Analyst</span>
-        </div>
- 
-        <div class="md:hidden text-blue-accent text-2xl cursor-pointer" onclick="document.getElementById('mobileMenu').classList.toggle('hidden')">
+<nav class="fixed top-0 w-full z-50 bg-navy-deep/85 backdrop-blur-md border-b border-blue-accent/15">
+    <div class="flex justify-between items-center max-w-[1200px] mx-auto px-4 md:px-12 h-16">
+        <a href="#home" class="font-semibold text-lg text-text-primary flex items-center gap-3">
+            <span class="text-blue-light">Mohammad Sahil</span>
+            <span class="hidden sm:inline text-xs text-text-secondary font-mono border-l border-blue-accent/30 pl-3">Data Analyst</span>
+        </a>
+
+        <button type="button" aria-label="Toggle menu" class="md:hidden text-blue-light text-2xl cursor-pointer" onclick="document.getElementById('mobileMenu').classList.toggle('hidden')">
             <span class="material-symbols-outlined">menu</span>
+        </button>
+
+        <div id="mobileMenu" class="hidden md:hidden absolute top-16 left-0 w-full bg-navy-deep/98 border-b border-blue-accent/20 flex-col gap-1 p-4">
+            <a class="nav-link px-4 py-3 block" href="#home" onclick="document.getElementById('mobileMenu').classList.add('hidden')">Home</a>
+            <a class="nav-link px-4 py-3 block" href="#about" onclick="document.getElementById('mobileMenu').classList.add('hidden')">About</a>
+            <a class="nav-link px-4 py-3 block" href="#projects" onclick="document.getElementById('mobileMenu').classList.add('hidden')">Projects</a>
+            <a class="nav-link px-4 py-3 block" href="#skills" onclick="document.getElementById('mobileMenu').classList.add('hidden')">Skills</a>
+            <a class="nav-link px-4 py-3 block" href="#certifications" onclick="document.getElementById('mobileMenu').classList.add('hidden')">Certifications</a>
+            <a class="nav-link px-4 py-3 block" href="#contact" onclick="document.getElementById('mobileMenu').classList.add('hidden')">Contact</a>
+            <a href="Mohammad_Sahil_CV_Updated.pdf" download class="btn-primary px-4 py-3 mt-2 text-center text-sm flex items-center justify-center gap-2">
+                <span class="material-symbols-outlined text-sm">download</span> Download CV
+            </a>
         </div>
- 
-        <div id="mobileMenu" class="hidden md:hidden absolute top-16 left-0 w-full bg-navy-deep/95 backdrop-blur-xl border-b border-blue-accent/15 flex-col gap-2 p-4">
-            <a class="nav-link px-4 py-3 block" href="#home">Home</a>
-            <a class="nav-link px-4 py-3 block" href="#about">About</a>
-            <a class="nav-link px-4 py-3 block" href="#projects">Projects</a>
-            <a class="nav-link px-4 py-3 block" href="#skills">Skills</a>
-            <a class="nav-link px-4 py-3 block" href="#contact">Contact</a>
-        </div>
- 
-        <div class="hidden md:flex items-center gap-8">
-            <a class="nav-link text-sm transition" href="#home">Home</a>
-            <a class="nav-link text-sm transition" href="#about">About</a>
-            <a class="nav-link text-sm transition" href="#projects">Projects</a>
-            <a class="nav-link text-sm transition" href="#skills">Skills</a>
-            <a class="nav-link text-sm transition" href="#contact">Contact</a>
-            <a href="Mohammad_Sahil_CV_Updated.pdf" download class="btn-primary px-5 py-2 text-sm flex items-center gap-2">
+
+        <div class="hidden md:flex items-center gap-7">
+            <a class="nav-link text-sm" href="#home">Home</a>
+            <a class="nav-link text-sm" href="#about">About</a>
+            <a class="nav-link text-sm" href="#projects">Projects</a>
+            <a class="nav-link text-sm" href="#skills">Skills</a>
+            <a class="nav-link text-sm" href="#certifications">Certifications</a>
+            <a class="nav-link text-sm" href="#contact">Contact Me</a>
+            <a href="Mohammad_Sahil_CV_Updated.pdf" download class="btn-primary px-4 py-2 text-sm flex items-center gap-1.5">
                 <span class="material-symbols-outlined text-sm">download</span> CV
             </a>
         </div>
     </div>
 </nav>
- 
+
 <main>
-    <!-- 1. HOME / HERO SECTION -->
-    <section class="relative min-h-screen flex flex-col justify-center pt-24 pb-12 px-4 md:px-16" id="home">
-        <div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    <!-- 1. HERO SECTION -->
+    <section class="relative min-h-screen flex flex-col justify-center pt-24 pb-12 px-4 md:px-12" id="home">
+        <div class="max-w-[1200px] mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div class="flex flex-col items-start">
                 <div class="inline-flex items-center gap-2 mb-6 px-4 py-1.5 rounded-full tag">
-                    <span class="w-2 h-2 rounded-full bg-blue-accent animate-pulse"></span>
-                    AVAILABLE FOR OPPORTUNITIES
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    AVAILABLE IN DOHA | NOC READY
                 </div>
-                <h1 class="text-4xl md:text-5xl font-bold text-text-primary mb-6 leading-tight">
-                    Mohammad Sahil<br><span class="text-blue-light">Data Analyst</span>
+                <h1 class="text-4xl md:text-5xl font-bold text-text-primary mb-5 leading-tight">
+                    Mohammad Sahil<br>
+                    <span class="text-blue-light">Data Analyst & Reporting Specialist</span>
                 </h1>
-                <p class="text-text-secondary mb-8 max-w-lg leading-relaxed text-base">
-                    Data Analyst passionate about turning raw data into meaningful insights. Skilled in SQL, Python, Power BI, and Advanced Excel to solve real-world business problems.
+                <p class="text-text-secondary mb-7 max-w-xl leading-relaxed text-base">
+                    Data Analyst based in Doha, Qatar, specializing in turning messy POS, CRM, and billing data into automated executive dashboards. Experienced in <strong class="text-text-primary">SQL, Python (Pandas), Power BI, and Advanced Excel</strong>—with a track record of cutting daily reporting time by <strong class="text-blue-light">60% (from 5 hours to 2 hours)</strong>.
                 </p>
- 
+
                 <!-- Core Skills Tags -->
-                <div class="flex flex-wrap gap-3 mb-8">
-                    <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/mysql/00758F" class="w-3.5 h-3.5" alt="SQL">SQL</span>
-                    <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/python/3776AB" class="w-3.5 h-3.5" alt="Python">Python</span>
+                <div class="flex flex-wrap gap-2.5 mb-8">
+                    <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/mysql/60a5fa" class="w-3.5 h-3.5" alt="SQL">SQL</span>
+                    <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/python/60a5fa" class="w-3.5 h-3.5" alt="Python">Python</span>
                     <span class="tag flex items-center gap-1.5"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/New_Power_BI_Logo.svg" class="w-3.5 h-3.5" alt="Power BI">Power BI</span>
                     <span class="tag flex items-center gap-1.5"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft_Office_Excel_(2019%E2%80%932025).svg" class="w-3.5 h-3.5" alt="Excel">Advanced Excel</span>
                     <span class="tag flex items-center gap-1.5"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tableau_Logo.png" class="w-3.5 h-3.5 object-contain" alt="Tableau">Tableau</span>
                 </div>
- 
-                <div class="flex flex-wrap gap-4">
-                    <a href="#projects" class="btn-primary px-6 py-3 text-sm flex items-center gap-2">
+
+                <!-- Conversion CTAs -->
+                <div class="flex flex-wrap gap-3">
+                    <a href="Mohammad_Sahil_CV_Updated.pdf" download class="btn-primary px-6 py-3 text-sm flex items-center gap-2">
+                        <span class="material-symbols-outlined text-sm">download</span> Download CV
+                    </a>
+                    <a href="#contact" class="btn-outline px-6 py-3 text-sm flex items-center gap-2">
+                        <span class="material-symbols-outlined text-sm">mail</span> Hire Me / Contact
+                    </a>
+                    <a href="#projects" class="btn-outline px-5 py-3 text-sm flex items-center gap-2">
                         <span class="material-symbols-outlined text-sm">folder_open</span> View Projects
                     </a>
-                    <a href="https://mohammad-sahil1.github.io/Sahils_AI_DataStudio_v5/" target="_blank" rel="noopener" class="btn-outline px-6 py-3 text-sm flex items-center gap-2">
-                        <span class="material-symbols-outlined text-sm">code</span> Launch Data Studio
-                    </a>
-                    <a href="https://github.com/Mohammad-Sahil1" target="_blank" rel="noopener noreferrer" class="btn-outline px-6 py-3 text-sm flex items-center gap-2">
+                    <a href="https://github.com/Mohammad-Sahil1" target="_blank" rel="noopener noreferrer" class="btn-outline px-5 py-3 text-sm flex items-center gap-2">
                         <span class="material-symbols-outlined text-sm">terminal</span> GitHub
-                    </a>
-                    <a href="Mohammad_Sahil_CV.pdf" download class="btn-primary px-6 py-3 text-sm flex items-center gap-2">
-                        <span class="material-symbols-outlined text-sm">download</span> Download CV
                     </a>
                 </div>
             </div>
- 
+
             <!-- Profile Photo -->
             <div class="relative flex justify-center md:justify-end">
                 <div class="relative">
-                    <div class="absolute -inset-3 bg-blue-accent/10 rounded-2xl blur-2xl"></div>
+                    <div class="absolute -inset-3 bg-blue-accent/15 rounded-2xl blur-2xl"></div>
                     <div class="relative card p-2 rounded-2xl overflow-hidden">
-                         <img src="IMG_0509.JPG.jpeg" alt="Mohammad Sahil Profile Photo" class="w-full max-w-sm h-auto rounded-xl object-cover">
+                        <img src="IMG_0509.jpeg" alt="Mohammad Sahil Profile Photo" class="w-full max-w-sm h-auto rounded-xl object-cover">
+                    </div>
                 </div>
             </div>
         </div>
- 
+
         <!-- Key Achievements Bar -->
-        <div class="max-w-[1200px] mx-auto mt-16 grid grid-cols-2 md:grid-cols-4 gap-4">
-            <div class="achievement-bar p-6 text-center">
+        <div class="max-w-[1200px] mx-auto w-full mt-14 grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="achievement-bar p-5 text-center">
+                <h3 class="text-3xl font-bold text-blue-light mb-1">60%</h3>
+                <p class="text-xs text-text-secondary font-mono uppercase">Reporting Time Saved</p>
+            </div>
+            <div class="achievement-bar p-5 text-center">
+                <h3 class="text-3xl font-bold text-blue-light mb-1">95%+</h3>
+                <p class="text-xs text-text-secondary font-mono uppercase">Data Accuracy</p>
+            </div>
+            <div class="achievement-bar p-5 text-center">
                 <h3 class="text-3xl font-bold text-blue-light mb-1">3</h3>
                 <p class="text-xs text-text-secondary font-mono uppercase">Live Projects</p>
             </div>
-            <div class="achievement-bar p-6 text-center">
-                <h3 class="text-3xl font-bold text-blue-light mb-1">95%</h3>
-                <p class="text-xs text-text-secondary font-mono uppercase">Data Accuracy</p>
-            </div>
-            <div class="achievement-bar p-6 text-center">
-                <h3 class="text-3xl font-bold text-blue-light mb-1">5+</h3>
-                <p class="text-xs text-text-secondary font-mono uppercase">Certifications</p>
-            </div>
-            <div class="achievement-bar p-6 text-center">
+            <div class="achievement-bar p-5 text-center">
                 <h3 class="text-3xl font-bold text-blue-light mb-1">2+</h3>
                 <p class="text-xs text-text-secondary font-mono uppercase">Years Experience</p>
             </div>
         </div>
     </section>
- 
+
     <!-- 2. ABOUT SECTION -->
-    <section id="about" class="max-w-[1200px] mx-auto px-4 md:px-16 py-20">
+    <section id="about" class="max-w-[1200px] mx-auto px-4 md:px-12 py-16">
         <div class="card p-8 md:p-12">
-            <p class="section-label mb-2">ABOUT</p>
+            <p class="section-label mb-2">About</p>
             <h2 class="text-2xl font-semibold text-text-primary mb-6">About Me</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-                <div>
-                    <p class="text-text-secondary leading-relaxed mb-4">
-                        Hi, I'm Mohammad Sahil - Data Analyst in Doha, Qatar, currently at Ooredoo [VH]. I turn messy POS, CRM and billing data into clean Power BI dashboards that managers can actually use. I automate reporting with Python (Pandas) and SQL - cut daily reporting from 5 hours to 2 hours. I speak English, Hindi, Urdu, Nepali, and conversational Arabic.
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                <div class="space-y-4 text-text-secondary leading-relaxed">
+                    <p>
+                        I am a Doha-based Data Analyst currently supporting telecom and commercial reporting operations at Ooredoo [VH]. My core strength lies in bridging the gap between raw, fragmented operational data and clear, decision-ready business intelligence.
                     </p>
-                    <p class="text-text-secondary leading-relaxed">
-                        I have built multiple live data analytics tools and dashboards used in real-world business scenarios. My expertise spans data cleaning, predictive imputation, interactive visualization, and automated reporting.
+                    <p>
+                        Rather than relying on manual spreadsheet consolidation, I automate end-to-end reporting workflows using <strong class="text-text-primary">Python (Pandas), SQL, and VBA</strong>, and design interactive <strong class="text-text-primary">Power BI and Excel</strong> dashboards built for non-technical managers. Multilingual in English, Hindi, Urdu, Nepali, and conversational Arabic, I work comfortably across diverse, fast-paced teams in Qatar.
                     </p>
                 </div>
-                <div class="border-l-2 border-blue-accent/30 pl-8">
-                    <p class="section-label mb-4">CURRENT FOCUS</p>
-                    <ul class="space-y-3">
-                        <li class="flex items-center gap-3 text-text-secondary">
-                            <span class="material-symbols-outlined text-blue-accent text-xl">check_circle</span>
-                            Building Meaningful data analytics dashboards
+                <div class="border-l-2 border-blue-accent/40 pl-6 md:pl-8">
+                    <p class="section-label mb-4">Current Focus & Readiness</p>
+                    <ul class="space-y-3 text-sm md:text-base">
+                        <li class="flex items-start gap-3 text-text-secondary">
+                            <span class="material-symbols-outlined text-blue-light text-xl mt-0.5">check_circle</span>
+                            End-to-end KPI dashboards & executive reporting in Power BI
                         </li>
-                        <li class="flex items-center gap-3 text-text-secondary">
-                            <span class="material-symbols-outlined text-blue-accent text-xl">check_circle</span>
-                            Advanced Python and ML techniques
+                        <li class="flex items-start gap-3 text-text-secondary">
+                            <span class="material-symbols-outlined text-blue-light text-xl mt-0.5">check_circle</span>
+                            SQL data modeling, querying, and automated ETL workflows
                         </li>
-                        <li class="flex items-center gap-3 text-text-secondary">
-                            <span class="material-symbols-outlined text-blue-accent text-xl">check_circle</span>
-                            Business Intelligence and Strategy
+                        <li class="flex items-start gap-3 text-text-secondary">
+                            <span class="material-symbols-outlined text-blue-light text-xl mt-0.5">check_circle</span>
+                            Operational efficiency & automated Python reporting scripts
                         </li>
-                        <li class="flex items-center gap-3 text-text-secondary">
-                            <span class="material-symbols-outlined text-blue-accent text-xl">check_circle</span>
-                            Available immediately with NOC from employer
+                        <li class="flex items-start gap-3 text-text-primary font-medium">
+                            <span class="material-symbols-outlined text-emerald-400 text-xl mt-0.5">verified</span>
+                            Immediately available in Qatar with a transferable NOC
                         </li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
- 
+
     <!-- 3. PROJECTS SECTION -->
-    <section id="projects" class="max-w-[1200px] mx-auto px-4 md:px-16 py-20">
-        <div class="mb-12">
-            <p class="section-label mb-2">PORTFOLIO_EXHIBIT</p>
+    <section id="projects" class="max-w-[1200px] mx-auto px-4 md:px-12 py-16">
+        <div class="mb-10">
+            <p class="section-label mb-2">Portfolio Exhibit</p>
             <h2 class="text-2xl font-semibold text-text-primary">Featured Projects</h2>
         </div>
- 
+
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <!-- Project 1: AI Data Studio -->
-            <div class="card overflow-hidden">
+            <!-- Project 1 -->
+            <div class="card overflow-hidden flex flex-col">
                 <div class="h-48 relative overflow-hidden bg-navy-mid">
-                    <img src="./Sahil%E2%80%99s%20AI%20Data%20Studio%20Hero%20Banner.png" alt="Sahil's AI Data Studio v5.0 - Advanced Data Analytics Platform"  class="w-full h-full object-cover" loading="lazy" > 
-                    <div class="absolute inset-0 bg-gradient-to-t from-navy-deep via-transparent to-transparent opacity-60"></div>
+                    <img src="./Sahil%E2%80%99s%20AI%20Data%20Studio%20Hero%20Banner.png" alt="Sahil's AI Data Studio v5.0" class="w-full h-full object-cover" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-deep/80 via-transparent to-transparent"></div>
                 </div>
-                <div class="p-6">
-                    <div class="flex gap-2 mb-4">
-                        <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/html5/e34f26" class="w-3.5 h-3.5" alt="HTML5">HTML</span>
+                <div class="p-6 flex flex-col flex-1">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/html5/e34f26" class="w-3.5 h-3.5" alt="HTML5">HTML5</span>
                         <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/javascript/f7df1e" class="w-3.5 h-3.5" alt="JavaScript">JS</span>
                         <span class="tag">ECHARTS</span>
                     </div>
-                    <h4 class="text-lg font-semibold text-text-primary mb-3">Sahil's AI Data Studio v5.0</h4>
-                    <p class="text-text-secondary text-sm mb-6">
-                        Full-featured data analytics web app. Upload any CSV, Excel, or JSON file and clean, analyze, and visualize it instantly. Includes predictive imputation and chunk-based processing, Non of data leaves your computer's 🖥 
+                    <h3 class="text-lg font-semibold text-text-primary mb-2">Sahil's AI Data Studio v5.0</h3>
+                    <p class="text-text-secondary text-sm leading-relaxed mb-6 flex-1">
+                        Client-side data cleaning and analytics engine. Enables analysts to clean, profile, and visualize CSV, Excel, and JSON datasets locally—ensuring 100% data privacy for sensitive commercial records. Includes chunk-based processing and predictive imputation for missing values.
                     </p>
-                    <a href="https://mohammad-sahil1.github.io/Sahils_AI_DataStudio_v5/" target="_blank" rel="noopener" class="btn-outline px-4 py-2 text-xs flex items-center gap-2 inline-flex">
-                        Click On Me <span class="material-symbols-outlined text-sm">open_in_new</span>
+                    <a href="https://mohammad-sahil1.github.io/Sahils_AI_DataStudio_v5/" target="_blank" rel="noopener" class="btn-outline px-4 py-2 text-xs inline-flex items-center justify-center gap-2 w-fit">
+                        Launch Live App <span class="material-symbols-outlined text-sm">open_in_new</span>
                     </a>
                 </div>
             </div>
- 
-            <!-- Project 2: Sales Visualizations Dashboard -->
-            <div class="card overflow-hidden">
+
+            <!-- Project 2 -->
+            <div class="card overflow-hidden flex flex-col">
                 <div class="h-48 relative overflow-hidden bg-navy-mid">
-                    <img src="https://media.base44.com/images/public/6a678710d494d5df983d27b8/9568bc4ef_generated_image.png" alt="Sales Visualizations Dashboard Preview" class="w-full h-full object-cover">
-                    <div class="absolute inset-0 bg-gradient-to-t from-navy-deep via-transparent to-transparent opacity-60"></div>
+                    <img src="https://media.base44.com/images/public/6a678710d494d5df983d27b8/9568bc4ef_generated_image.png" alt="Sales Visualizations Dashboard" class="w-full h-full object-cover" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-deep/80 via-transparent to-transparent"></div>
                 </div>
-                <div class="p-6">
-                    <div class="flex gap-2 mb-4">
-                        <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/html5/e34f26" class="w-3.5 h-3.5" alt="HTML5">HTML</span>
-                        <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/javascript/f7df1e" class="w-3.5 h-3.5" alt="JavaScript">JS</span>
+                <div class="p-6 flex flex-col flex-1">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="tag">DUCKDB</span>
+                        <span class="tag">ECHARTS</span>
                         <span class="tag">GRIDSTACK</span>
                     </div>
-                    <h4 class="text-lg font-semibold text-text-primary mb-3">Sales Visualizations Dashboard</h4>
-                    <p class="text-text-secondary text-sm mb-6">
-                        Meaningful sales dashboard with draggable widgets, real-time KPIs, and multi-format export. Built with ECharts, GridStack, and DuckDB for client-side analytics, Ready to take the Decisions..
+                    <h3 class="text-lg font-semibold text-text-primary mb-2">Sales Visualizations Dashboard</h3>
+                    <p class="text-text-secondary text-sm leading-relaxed mb-6 flex-1">
+                        Interactive commercial performance monitor featuring draggable KPI widgets, real-time filtering, and multi-format executive exports. Powered by DuckDB for fast client-side SQL aggregation, helping managers track revenue trends and regional variances without IT bottlenecks.
                     </p>
-                    <a href="https://mohammad-sahil1.github.io/Sales-Visualizations-Dashboard/" target="_blank" rel="noopener" class="btn-outline px-4 py-2 text-xs flex items-center gap-2 inline-flex">
-                        LIVE DASHBOARD <span class="material-symbols-outlined text-sm">open_in_new</span>
+                    <a href="https://mohammad-sahil1.github.io/Sales-Visualizations-Dashboard/" target="_blank" rel="noopener" class="btn-outline px-4 py-2 text-xs inline-flex items-center justify-center gap-2 w-fit">
+                        View Live Dashboard <span class="material-symbols-outlined text-sm">open_in_new</span>
                     </a>
                 </div>
             </div>
- 
-            <!-- Project 3: Excel Sales Dashboard -->
-            <div class="card overflow-hidden">
+
+            <!-- Project 3 -->
+            <div class="card overflow-hidden flex flex-col">
                 <div class="h-48 relative overflow-hidden bg-navy-mid">
-                    <img src="https://media.base44.com/images/public/6a678710d494d5df983d27b8/e8ace78b5_generated_image.png" alt="Sales and Target Performance Excel Dashboard Preview" class="w-full h-full object-cover">
-                    <div class="absolute inset-0 bg-gradient-to-t from-navy-deep via-transparent to-transparent opacity-60"></div>
+                    <img src="https://media.base44.com/images/public/6a678710d494d5df983d27b8/e8ace78b5_generated_image.png" alt="Sales and Target Performance Excel Dashboard" class="w-full h-full object-cover" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-deep/80 via-transparent to-transparent"></div>
                 </div>
-                <div class="p-6">
-                    <div class="flex gap-2 mb-4">
+                <div class="p-6 flex flex-col flex-1">
+                    <div class="flex flex-wrap gap-2 mb-4">
                         <span class="tag flex items-center gap-1.5"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft_Office_Excel_(2019%E2%80%932025).svg" class="w-3.5 h-3.5" alt="Excel">EXCEL</span>
                         <span class="tag">VBA</span>
-                        <span class="tag">DASHBOARD</span>
+                        <span class="tag">REPORTING</span>
                     </div>
-                    <h4 class="text-lg font-semibold text-text-primary mb-3">Sales & Target Performance Dashboard</h4>
-                    <p class="text-text-secondary text-sm mb-6">
-                        Advanced Excel dashboard with VBA macros for sales target tracking, KPI monitoring, and automated reporting. Includes conditional formatting and dynamic charts.
+                    <h3 class="text-lg font-semibold text-text-primary mb-2">Sales & Target Performance Dashboard</h3>
+                    <p class="text-text-secondary text-sm leading-relaxed mb-6 flex-1">
+                        Automated target tracking and KPI reporting system built with Excel VBA macros. Replaced manual weekly sales-versus-target reconciliation with conditional exception flags and dynamic visual summaries, giving leadership immediate visibility into underperforming segments.
                     </p>
-                    <a href="https://github.com/Mohammad-Sahil1/excel-sales-dashboard" target="_blank" rel="noopener" class="btn-outline px-4 py-2 text-xs flex items-center gap-2 inline-flex">
-                        VIEW ON GITHUB <span class="material-symbols-outlined text-sm">open_in_new</span>
+                    <a href="https://github.com/Mohammad-Sahil1/excel-sales-dashboard" target="_blank" rel="noopener" class="btn-outline px-4 py-2 text-xs inline-flex items-center justify-center gap-2 w-fit">
+                        View Source Code <span class="material-symbols-outlined text-sm">open_in_new</span>
                     </a>
                 </div>
             </div>
         </div>
     </section>
- 
+
     <!-- 4. SKILLS SECTION -->
-    <section id="skills" class="max-w-[1200px] mx-auto px-4 md:px-16 py-20">
-        <div class="mb-12">
-            <p class="section-label mb-2">EXPERTISE</p>
+    <section id="skills" class="max-w-[1200px] mx-auto px-4 md:px-12 py-16">
+        <div class="mb-10">
+            <p class="section-label mb-2">Expertise</p>
             <h2 class="text-2xl font-semibold text-text-primary">Technical Skills</h2>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div class="card p-8">
-                <div class="text-blue-accent mb-6">
+                <div class="text-blue-light mb-5">
                     <span class="material-symbols-outlined text-4xl">database</span>
                 </div>
-                <h3 class="text-lg font-semibold text-text-primary mb-6">Data Management</h3>
-                <div class="flex flex-wrap gap-3">
-                    <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/mysql/00758F" class="w-3.5 h-3.5" alt="SQL">SQL</span>
-                    <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/mysql/00758F" class="w-3.5 h-3.5" alt="MySQL">MySQL</span>
-                    <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/postgresql/4169E1" class="w-3.5 h-3.5" alt="PostgreSQL">PostgreSQL</span>
+                <h3 class="text-lg font-semibold text-text-primary mb-5">Data Management</h3>
+                <div class="flex flex-wrap gap-2.5">
+                    <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/mysql/60a5fa" class="w-3.5 h-3.5" alt="SQL">SQL</span>
+                    <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/mysql/60a5fa" class="w-3.5 h-3.5" alt="MySQL">MySQL</span>
+                    <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/postgresql/60a5fa" class="w-3.5 h-3.5" alt="PostgreSQL">PostgreSQL</span>
                 </div>
             </div>
             <div class="card p-8">
-                <div class="text-blue-accent mb-6">
+                <div class="text-blue-light mb-5">
                     <span class="material-symbols-outlined text-4xl">code_blocks</span>
                 </div>
-                <h3 class="text-lg font-semibold text-text-primary mb-6">Programming & ML</h3>
-                <div class="flex flex-wrap gap-3">
-                    <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/python/3776AB" class="w-3.5 h-3.5" alt="Python">Python</span>
-                    <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/pandas/150458" class="w-3.5 h-3.5" alt="Pandas">Pandas/NumPy</span>
+                <h3 class="text-lg font-semibold text-text-primary mb-5">Programming & Automation</h3>
+                <div class="flex flex-wrap gap-2.5">
+                    <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/python/60a5fa" class="w-3.5 h-3.5" alt="Python">Python</span>
+                    <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/pandas/60a5fa" class="w-3.5 h-3.5" alt="Pandas">Pandas / NumPy</span>
                     <span class="tag flex items-center gap-1.5"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" class="w-3.5 h-3.5" alt="Scikit-Learn">Scikit-Learn</span>
                 </div>
             </div>
             <div class="card p-8">
-                <div class="text-blue-accent mb-6">
+                <div class="text-blue-light mb-5">
                     <span class="material-symbols-outlined text-4xl">bar_chart</span>
                 </div>
-                <h3 class="text-lg font-semibold text-text-primary mb-6">Visualization</h3>
-                <div class="flex flex-wrap gap-3">
+                <h3 class="text-lg font-semibold text-text-primary mb-5">BI & Visualization</h3>
+                <div class="flex flex-wrap gap-2.5">
                     <span class="tag flex items-center gap-1.5"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/New_Power_BI_Logo.svg" class="w-3.5 h-3.5" alt="Power BI">Power BI</span>
                     <span class="tag flex items-center gap-1.5"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tableau_Logo.png" class="w-3.5 h-3.5 object-contain" alt="Tableau">Tableau</span>
                     <span class="tag flex items-center gap-1.5"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft_Office_Excel_(2019%E2%80%932025).svg" class="w-3.5 h-3.5" alt="Excel">Advanced Excel</span>
@@ -523,223 +477,163 @@
             </div>
         </div>
     </section>
- 
-    <!-- Certifications Section -->
-    <section id="certifications" class="max-w-[1200px] mx-auto px-4 md:px-16 py-20">
-        <div class="mb-12">
-            <p class="section-label mb-2">CREDENTIALS</p>
+
+    <!-- 5. CERTIFICATIONS SECTION -->
+    <section id="certifications" class="max-w-[1200px] mx-auto px-4 md:px-12 py-16">
+        <div class="mb-10">
+            <p class="section-label mb-2">Credentials</p>
             <h2 class="text-2xl font-semibold text-text-primary">Achievements & Certifications</h2>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <div class="card p-6">
-                <span class="material-symbols-outlined text-blue-accent mb-4 text-3xl">workspace_premium</span>
+            <div class="card p-6 flex flex-col">
+                <span class="material-symbols-outlined text-blue-light mb-4 text-3xl">workspace_premium</span>
                 <h4 class="text-base font-semibold text-text-primary mb-1">Data Visualization</h4>
-                <p class="text-text-secondary text-sm mb-4">Acacia University</p>
-                <div class="flex flex-wrap gap-2">
-                    <button type="button" class="btn-outline px-4 py-2 text-xs flex items-center gap-2 inline-flex"
-                        onclick="openCertModal('Data Visualization — Acacia University',
-                            'Acacia%20University%20Essentials%20of%20Data%20Visualization%20using%20MS%20Excel%20-%20Cerificate.pdf',
-                            'Acacia%20University%20Essentials%20of%20Data%20Visualization%20using%20MS%20Excel%20-%20Result.pdf')">
-                        <span class="material-symbols-outlined text-sm">visibility</span> Click on me to View
-                    </button>
-                </div>
+                <p class="text-text-secondary text-sm mb-5 flex-1">Acacia University</p>
+                <button type="button" class="btn-outline px-4 py-2 text-xs inline-flex items-center justify-center gap-2 w-fit"
+                    onclick="openCertModal('Data Visualization — Acacia University',
+                        'Acacia%20University%20Essentials%20of%20Data%20Visualization%20using%20MS%20Excel%20-%20Cerificate.pdf',
+                        'Acacia%20University%20Essentials%20of%20Data%20Visualization%20using%20MS%20Excel%20-%20Result.pdf')">
+                    <span class="material-symbols-outlined text-sm">visibility</span> View Certificate
+                </button>
             </div>
-            <div class="card p-6">
-                <span class="material-symbols-outlined text-blue-accent mb-4 text-3xl">workspace_premium</span>
+            <div class="card p-6 flex flex-col">
+                <span class="material-symbols-outlined text-blue-light mb-4 text-3xl">workspace_premium</span>
                 <h4 class="text-base font-semibold text-text-primary mb-1">Python Programming</h4>
-                <p class="text-text-secondary text-sm mb-4">Ai For Techies</p>
-                <div class="flex flex-wrap gap-2">
-                    <button type="button" class="btn-outline px-4 py-2 text-xs flex items-center gap-2 inline-flex"
-                        onclick="openCertModal('Python Programming — Ai For Techies',
-                            'Ai%20For%20Techies%20Python%20Certificate.pdf',
-                            null)">
-                        <span class="material-symbols-outlined text-sm">visibility</span> Click on me to View
-                    </button>
-                </div>
+                <p class="text-text-secondary text-sm mb-5 flex-1">Ai For Techies</p>
+                <button type="button" class="btn-outline px-4 py-2 text-xs inline-flex items-center justify-center gap-2 w-fit"
+                    onclick="openCertModal('Python Programming — Ai For Techies',
+                        'Ai%20For%20Techies%20Python%20Certificate.pdf',
+                        null)">
+                    <span class="material-symbols-outlined text-sm">visibility</span> View Certificate
+                </button>
             </div>
-            <div class="card p-6">
-                <span class="material-symbols-outlined text-blue-accent mb-4 text-3xl">workspace_premium</span>
+            <div class="card p-6 flex flex-col">
+                <span class="material-symbols-outlined text-blue-light mb-4 text-3xl">workspace_premium</span>
                 <h4 class="text-base font-semibold text-text-primary mb-1">Basics of Python</h4>
-                <p class="text-text-secondary text-sm mb-4">Cambridge International Qualification</p>
-                <div class="flex flex-wrap gap-2">
-                    <button type="button" class="btn-outline px-4 py-2 text-xs flex items-center gap-2 inline-flex"
-                        onclick="openCertModal('Basics of Python — Cambridge International Qualification',
-                            'Cambridge%20International%20Qualification%20-%20Basics%20of%20Python%20-%20Certificate.pdf',
-                            'Cambridge%20International%20Qualification%20-%20Basics%20of%20Python%20-%20Result.pdf')">
-                        <span class="material-symbols-outlined text-sm">visibility</span> Click on me to View
-                    </button>
-                </div>
+                <p class="text-text-secondary text-sm mb-5 flex-1">Cambridge International Qualification</p>
+                <button type="button" class="btn-outline px-4 py-2 text-xs inline-flex items-center justify-center gap-2 w-fit"
+                    onclick="openCertModal('Basics of Python — Cambridge International Qualification',
+                        'Cambridge%20International%20Qualification%20-%20Basics%20of%20Python%20-%20Certificate.pdf',
+                        'Cambridge%20International%20Qualification%20-%20Basics%20of%20Python%20-%20Result.pdf')">
+                    <span class="material-symbols-outlined text-sm">visibility</span> View Certificate
+                </button>
             </div>
-            <div class="card p-6">
-                <span class="material-symbols-outlined text-blue-accent mb-4 text-3xl">workspace_premium</span>
+            <div class="card p-6 flex flex-col">
+                <span class="material-symbols-outlined text-blue-light mb-4 text-3xl">workspace_premium</span>
                 <h4 class="text-base font-semibold text-text-primary mb-1">Microsoft Power BI</h4>
-                <p class="text-text-secondary text-sm mb-4">Cambridge International Qualification</p>
-                <div class="flex flex-wrap gap-2">
-                    <button type="button" class="btn-outline px-4 py-2 text-xs flex items-center gap-2 inline-flex"
-                        onclick="openCertModal('Microsoft Power BI — Cambridge International Qualification',
-                            'Cambridge%20International%20Qualification%20Basics%20of%20Microsoft%20Power%20BI-%20Certificate.pdf',
-                            'Cambridge%20International%20Qualification%20Basics%20of%20Microsoft%20Power%20BI-%20Result.pdf')">
-                        <span class="material-symbols-outlined text-sm">visibility</span> Click on me to View
-                    </button>
-                </div>
+                <p class="text-text-secondary text-sm mb-5 flex-1">Cambridge International Qualification</p>
+                <button type="button" class="btn-outline px-4 py-2 text-xs inline-flex items-center justify-center gap-2 w-fit"
+                    onclick="openCertModal('Microsoft Power BI — Cambridge International Qualification',
+                        'Cambridge%20International%20Qualification%20-%20Microsoft%20Power%20BI%20-%20Certificate.pdf',
+                        null)">
+                    <span class="material-symbols-outlined text-sm">visibility</span> View Certificate
+                </button>
             </div>
-            <div class="card p-6">
-                <span class="material-symbols-outlined text-blue-accent mb-4 text-3xl">workspace_premium</span>
-                <h4 class="text-base font-semibold text-text-primary mb-1">Master ChatGPT</h4>
-                <p class="text-text-secondary text-sm mb-4">Uniathena</p>
-                <div class="flex flex-wrap gap-2">
-                    <button type="button" class="btn-outline px-4 py-2 text-xs flex items-center gap-2 inline-flex"
-                        onclick="openCertModal('Master ChatGPT — Uniathena',
-                            'Uniathena%20Master%20ChatGPT%20-%20OpenAI%20Certificate.pdf',
-                            'Uniathena%20Master%20ChatGPT%20-%20OpenAI%20Result.pdf')">
-                        <span class="material-symbols-outlined text-sm">visibility</span> Click on me to View
-                    </button>
-                </div>
+            <!-- Added ChatGPT Certificate -->
+            <div class="card p-6 flex flex-col">
+                <span class="material-symbols-outlined text-blue-light mb-4 text-3xl">workspace_premium</span>
+                <h4 class="text-base font-semibold text-text-primary mb-1">ChatGPT & AI Prompt Engineering</h4>
+                <p class="text-text-secondary text-sm mb-5 flex-1">AI Productivity Certification</p>
+                <button type="button" class="btn-outline px-4 py-2 text-xs inline-flex items-center justify-center gap-2 w-fit"
+                    onclick="openCertModal('ChatGPT & AI Prompt Engineering',
+                        'ChatGPT_Certificate.pdf',
+                        null)">
+                    <span class="material-symbols-outlined text-sm">visibility</span> View Certificate
+                </button>
             </div>
         </div>
     </section>
- 
-    <!-- 5. CONTACT SECTION -->
-    <section id="contact" class="max-w-[1200px] mx-auto px-4 md:px-16 py-24">
-        <div class="card p-12 text-center relative overflow-hidden">
-            <div class="absolute top-0 right-0 w-96 h-96 bg-blue-accent/8 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
-            <div class="absolute bottom-0 left-0 w-96 h-96 bg-blue-accent/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>
-            <div class="relative z-10">
-                <h2 class="text-3xl md:text-4xl font-bold text-text-primary mb-6">Let's build something data-driven</h2>
-                <p class="text-text-secondary mb-12 max-w-xl mx-auto">
-                    I am currently looking for new opportunities as a Data Analyst. If you are looking for someone who can bridge the gap between complex data and business strategy, let's connect.
-                </p>
-                <div class="flex flex-col md:flex-row justify-center gap-4">
-                    <a href="mailto:msahil2811@gmail.com" class="btn-primary px-10 py-4 text-sm flex items-center justify-center gap-2">
-                        <span class="material-symbols-outlined text-lg">mail</span> Email Me
-                    </a>
-                    <a href="tel:+97455521940" class="btn-outline px-10 py-4 text-sm flex items-center justify-center gap-2">
-                        <span class="material-symbols-outlined text-lg">call</span> +974 55521940
-                    </a>
-                    <a href="https://github.com/Mohammad-Sahil1" target="_blank" rel="noopener noreferrer" class="btn-outline px-10 py-4 text-sm flex items-center justify-center gap-2">
-                        <span class="material-symbols-outlined text-lg">terminal</span> GitHub
-                    </a>
-                </div>
+
+    <!-- 6. CONTACT SECTION -->
+    <section id="contact" class="max-w-[1200px] mx-auto px-4 md:px-12 py-16">
+        <div class="card p-8 md:p-12 text-center">
+            <p class="section-label mb-2">Get In Touch</p>
+            <h2 class="text-2xl md:text-3xl font-semibold text-text-primary mb-4">Ready to Join Your Team in Doha</h2>
+            <p class="text-text-secondary max-w-xl mx-auto mb-8">
+                Available for immediate joining with a transferable NOC. Reach out directly via Email, Phone, or WhatsApp to schedule an interview.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="mailto:msahil2811@gmail.com?subject=Data Analyst Role - Let's Connect" class="btn-primary px-6 py-3 text-sm inline-flex items-center gap-2">
+                    <span class="material-symbols-outlined text-sm">mail</span> Email Me
+                </a>
+                <a href="tel:+97455521940" class="btn-outline px-6 py-3 text-sm inline-flex items-center gap-2">
+                    <span class="material-symbols-outlined text-sm">call</span> +974 5552 1940
+                </a>
+                <a href="https://wa.me/97455521940" target="_blank" rel="noopener" class="btn-outline px-6 py-3 text-sm inline-flex items-center gap-2">
+                    <span class="material-symbols-outlined text-sm">chat</span> WhatsApp
+                </a>
             </div>
         </div>
     </section>
 </main>
- 
-<!-- Footer -->
-<footer class="w-full py-12 bg-[#050d1a]/80 backdrop-blur-md border-t border-blue-accent/15 mt-12">
-    <div class="flex flex-col md:flex-row justify-between items-center max-w-[1200px] mx-auto px-4 md:px-16 gap-6">
-        <div>
-            <div class="text-blue-light font-semibold mb-1">Mohammad Sahil</div>
-            <p class="text-text-muted text-xs font-mono uppercase">Data Analyst — Doha, Qatar — Available for roles</p>
-        </div>
- 
-        <div class="flex gap-4">
-            <a href="https://github.com/Mohammad-Sahil1" target="_blank" rel="noopener noreferrer" class="text-text-secondary hover:text-blue-light transition bg-white/5 p-3 rounded-xl border border-white/10">
-                <span class="material-symbols-outlined text-xl">terminal</span>
-            </a>
-            <a href="mailto:msahil2811@gmail.com" class="text-text-secondary hover:text-blue-light transition bg-white/5 p-3 rounded-xl border border-white/10">
-                <span class="material-symbols-outlined text-xl">mail</span>
-            </a>
-            <a href="tel:+97455521940" class="text-text-secondary hover:text-blue-light transition bg-white/5 p-3 rounded-xl border border-white/10">
-                <span class="material-symbols-outlined text-xl">call</span>
-            </a>
-        </div>
- 
-        <a href="Mohammad_Sahil_CV.pdf" download class="btn-primary px-6 py-2 text-sm flex items-center gap-2">
-            <span class="material-symbols-outlined text-sm">download</span> Download CV
-        </a>
-    </div>
-    <div class="text-center text-text-muted text-xs mt-8">
-        &copy; Mohammad Sahil. Available for Data Analyst roles in Qatar.
-    </div>
+
+<footer class="border-t border-blue-accent/15 py-8 text-center text-xs text-text-muted">
+    <p>&copy; 2026 Mohammad Sahil &middot; Data Analyst in Doha, Qatar</p>
 </footer>
- 
+
 <!-- Certificate View Modal -->
-<div id="certModalOverlay" class="cert-modal-overlay" onclick="if(event.target===this) closeCertModal()">
+<div id="certModal" class="cert-modal-overlay" onclick="if(event.target === this) closeCertModal()">
     <div class="cert-modal-box">
-        <div class="cert-modal-header">
-            <h3 id="certModalTitle" class="text-text-primary font-semibold text-base"></h3>
-            <button type="button" class="cert-modal-close" onclick="closeCertModal()" aria-label="Close">&times;</button>
+        <div class="flex justify-between items-center px-5 py-4 border-b border-blue-accent/20">
+            <h3 id="certModalTitle" class="text-base font-semibold text-text-primary">Certificate</h3>
+            <button type="button" class="text-text-secondary hover:text-blue-light text-2xl leading-none" onclick="closeCertModal()">&times;</button>
         </div>
-        <div class="cert-modal-body">
-            <iframe id="certModalFrame" src="" title="Certificate preview"></iframe>
+        <div class="cert-modal-body flex-1">
+            <iframe id="certModalFrame" src="" title="Certificate Preview"></iframe>
         </div>
-        <div class="cert-modal-footer" id="certModalFooter"></div>
+        <div class="flex flex-wrap justify-end gap-3 px-5 py-4 border-t border-blue-accent/20">
+            <button type="button" id="certSwitchBtn" class="btn-outline px-4 py-2 text-xs hidden" onclick="toggleCertDoc()">View Result</button>
+            <a id="certOpenNewTab" href="#" target="_blank" rel="noopener" class="btn-primary px-4 py-2 text-xs inline-flex items-center gap-1.5">
+                Open in New Tab <span class="material-symbols-outlined text-sm">open_in_new</span>
+            </a>
+        </div>
     </div>
 </div>
- 
+
 <script>
-    // Active nav link on scroll
-    const sections = document.querySelectorAll('section[id]');
-    const navLinks = document.querySelectorAll('.nav-link');
- 
-    window.addEventListener('scroll', () => {
-        let current = '';
-        sections.forEach(section => {
-            const top = section.offsetTop - 100;
-            if (window.scrollY >= top) {
-                current = section.getAttribute('id');
-            }
-        });
-        navLinks.forEach(link => {
-            link.classList.remove('active-nav');
-            if (link.getAttribute('href') === '#' + current) {
-                link.classList.add('active-nav');
-            }
-        });
-    });
- 
-    // Fade in on scroll
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
-            }
-        });
-    }, { threshold: 0.1 });
- 
-    document.querySelectorAll('.card').forEach(el => {
-        el.classList.add('fade-in');
-        observer.observe(el);
-    });
- 
-    // Certificate View Modal logic
-    function openCertModal(title, certPath, resultPath) {
-        const overlay = document.getElementById('certModalOverlay');
-        const titleEl = document.getElementById('certModalTitle');
-        const frame = document.getElementById('certModalFrame');
-        const footer = document.getElementById('certModalFooter');
- 
-        titleEl.textContent = title;
-        frame.src = certPath;
- 
-        let footerHtml = `<a href="${certPath}" target="_blank" rel="noopener" class="btn-outline px-4 py-2 text-xs inline-flex items-center gap-2">
-                <span class="material-symbols-outlined text-sm">open_in_new</span> Open Certificate
-            </a>`;
-        if (resultPath) {
-            footerHtml += `<a href="${resultPath}" target="_blank" rel="noopener" class="btn-outline px-4 py-2 text-xs inline-flex items-center gap-2">
-                <span class="material-symbols-outlined text-sm">open_in_new</span> Open Result File
-            </a>`;
+    let currentCertUrl = '';
+    let currentResultUrl = null;
+    let showingResult = false;
+
+    function openCertModal(title, certUrl, resultUrl) {
+        currentCertUrl = certUrl;
+        currentResultUrl = resultUrl;
+        showingResult = false;
+
+        document.getElementById('certModalTitle').textContent = title;
+        document.getElementById('certModalFrame').src = certUrl;
+        document.getElementById('certOpenNewTab').href = certUrl;
+
+        const switchBtn = document.getElementById('certSwitchBtn');
+        if (resultUrl) {
+            switchBtn.classList.remove('hidden');
+            switchBtn.textContent = 'View Result';
+        } else {
+            switchBtn.classList.add('hidden');
         }
-        footer.innerHTML = footerHtml;
- 
-        overlay.classList.add('open');
+
+        document.getElementById('certModal').classList.add('open');
         document.body.style.overflow = 'hidden';
     }
- 
+
+    function toggleCertDoc() {
+        if (!currentResultUrl) return;
+        showingResult = !showingResult;
+        const target = showingResult ? currentResultUrl : currentCertUrl;
+        document.getElementById('certModalFrame').src = target;
+        document.getElementById('certOpenNewTab').href = target;
+        document.getElementById('certSwitchBtn').textContent = showingResult ? 'View Certificate' : 'View Result';
+    }
+
     function closeCertModal() {
-        const overlay = document.getElementById('certModalOverlay');
-        const frame = document.getElementById('certModalFrame');
-        overlay.classList.remove('open');
-        frame.src = '';
+        document.getElementById('certModal').classList.remove('open');
+        document.getElementById('certModalFrame').src = '';
         document.body.style.overflow = '';
     }
- 
-    document.addEventListener('keydown', (e) => {
+
+    document.addEventListener('keydown', function(e) {
         if (e.key === 'Escape') closeCertModal();
     });
 </script>
- 
 </body>
 </html>
- 
